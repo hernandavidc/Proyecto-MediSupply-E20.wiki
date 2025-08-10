@@ -14,7 +14,7 @@
 ---
 
 ## 2. Épicas y Features del componente Móvil
-- **Épica 1:** [Enlace a la épica 1](URL_EPICA_1_MOVIL)
+- **Épica 1:** [EP003 - Módulo Fuerza de venta](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP003-:-Modulo-fuerza-de-venta-(Movil))
 - **Épica 2:** [Enlace a la épica 2](URL_EPICA_2_MOVIL)
 
 ### Features Móvil
