@@ -15,13 +15,19 @@
 
 ## 2. Épicas y Features del componente Móvil
 - **Épica 1:** [EP003 - Módulo Fuerza de venta](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP003-:-Modulo-fuerza-de-venta-(Movil))
-- **Épica 2:** [Enlace a la épica 2](URL_EPICA_2_MOVIL)
+- **Épica 2:** [EP003 - Módulo cliente](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP004:-Modulo-cliente-(Movil))
 
-### Features Móvil
-1. [Enlace a Feature 1](URL_FEATURE_1_MOVIL)
-2. [Enlace a Feature 2](URL_FEATURE_2_MOVIL)
-3. [Enlace a Feature 3](URL_FEATURE_3_MOVIL)
-4. [Enlace a Feature 4](URL_FEATURE_4_MOVIL)
+### Features Móvil 📱
+- [FV-01 – Consultar clientes asignados](FV‐01-–-Consultar-clientes-asignados)
+- [FV-02 – Consultar ruta de visitas](FV‐02-‐-Consultar-ruta-de-visitas)
+- [FV-03 – Registrar visita](FV‐03-‐-Registrar-visita)
+- [FV-04 – Crear pedido en línea](FV-04---Crear-pedido-en-linea)
+- [FV-05 – Recomendar productos](FV-05---Recomendar-productos)
+- [CL-01 – Registrar cliente institucional](CL‐01-‐-Registrar-cliente-institucional)
+- [CL-02 – Crear pedido por parte del cliente](CL‐02-‐-Crear-pedido-por-parte-del-cliente)
+- [CL-03 – Consultar estado de un pedido](CL‐03-‐-Consultar-estado-de-un-pedido)
+- [CL-04 – Consultar entregas programadas](CL‐04-‐-Consultar-entregas-programadas)
+- [CL-05 – Registrar devoluciones o no conformidades](CL-05---Registro-de-devoluciones-o-no-conformidades)
 
 ---
 
