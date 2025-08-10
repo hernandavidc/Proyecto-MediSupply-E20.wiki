@@ -15,14 +15,14 @@ Mock | mock
 | Negociable              | La historia de usuario esta sujeta a la negociación. | Adrián Becerra |
 | Valiosa                 | La historia de usuario agrega valor al negocio. | Adrián Becerra |
 | Estimable               | Para que la historia de usuario sea estimable es importante refinar los criterios de aceptación. | Adrián Becerra |
-| Suficientemente pequeña | La historia de usuario tiene un alcance concreto y no es grande. 
+| Suficientemente pequeña | La historia de usuario tiene un alcance que podría presentar ambigüedades por los criterios de aceptación. | Adrián Becerra | 
 | Testeable               | Apenas se pueda corregir los criterios de aceptación la historia tendrá la capacidad de ser probada. | Adrián Becerra |
 
 ## Observaciones adicionales
 
 | Atributo | Comentario | Realizado por |
-| -- | -- | -- |
-| Completo | El nombre debe representar una acción (Ej.: Crear pedido por parte del cliente) | Adrián Becerra |
+| -------- | -- | -- |
+| Completo    | El nombre debe representar una acción (Ej.: Crear pedido por parte del cliente) | Adrián Becerra |
 | Consistente | Número de identificación tributaria: ¿Qué vamos a validar? | Adrián Becerra |
 |  | Mostrar fecha estimada de entrega en ≤2 segundos: Es un requisito de calidad y no debería ser un criterio de aceptación. | Adrián Becerra |
 | | Validar disponibilidad en tiempo real: Esta podría ser una historia de usuario porque si la usamos como criterio de aceptación daría lugar a un alcance mas largo de lo previsto. | Adrián Becerra |
