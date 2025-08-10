@@ -1,12 +1,13 @@
-# CL-05 - Registro de devoluciones o no conformidades
+# CL-05 - Registrar devoluciones o no conformidades
 
 Identificador | CL-05
 -- | --
 Identificador | CL-05
-Nombre | Registro de devoluciones o no conformidades
+Nombre | Registrar devoluciones o no conformidades
 Descripción | Como cliente institucional quiero registrar devoluciones o no conformidades con evidencia, para asegurar que el área logística tome acciones correctivas oportunas.
-Criterios de aceptación | - Adjuntar fotos y texto.<br>- Registro en ≤2 segundos.<br>- Confirmación visual de recepción de la solicitud.
-Mock | mock
+Criterios de aceptación | - Adjuntar fotos y texto.<br>- Confirmación visual de recepción de la solicitud.
+Mock | <img width="470" height="838" alt="Captura de pantalla 2025-08-10 a la(s) 5 34 34 p  m" src="https://github.com/user-attachments/assets/05532fea-adf2-44ff-9b3a-61c408353bd7" />
+
 
 ## Revisión
 
