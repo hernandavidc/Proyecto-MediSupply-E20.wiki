@@ -1,6 +1,6 @@
 📱 Mobile – Fuerza de Ventas
 
-- [FV-01 – Consulta de clientes asignados](FV‐01-–-Consulta-de-clientes-asignados)
+- [FV-01 – Consultar clientes asignados](FV‐01-–-Consultar-clientes-asignados)
 - [FV-02 – Consulta de ruta de visitas](FV-02---Consulta-de-ruta-de-visitas)
 - [FV-03 – Registro de visita](FV-03---Registro-de-visita)
 - [FV-04 – Creación de pedido en línea](FV-04---Creacion-de-pedido-en-linea)
