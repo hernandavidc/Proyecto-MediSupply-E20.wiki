@@ -4,7 +4,7 @@
 - [FV-02 – Consultar ruta de visitas](FV‐02-‐-Consultar-ruta-de-visitas)
 - [FV-03 – Registrar visita](FV‐03-‐-Registrar-visita)
 - [FV-04 – Crear pedido en línea](FV-04---Crear-pedido-en-linea)
-- [FV-05 – Recomendación de productos](FV-05---Recomendacion-de-productos)
+- [FV-05 – Recomendar productos](FV-05---Recomendar-productos)
 
 📱 Mobile – Clientes
 - [CL-01 – Registro de cliente institucional](CL‐01-‐-Registrar-cliente-institucional)
