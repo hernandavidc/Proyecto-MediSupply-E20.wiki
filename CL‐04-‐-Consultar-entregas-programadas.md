@@ -1,11 +1,11 @@
-# CL-04 - Consulta de entregas programadas
+# CL-04 - Consultar entregas programadas
 
 Identificador | CL-04
 -- | --
-Nombre | Consulta de entregas programadas
+Nombre | Consultar entregas programadas
 Descripción | Como cliente institucional quiero ver mis entregas programadas, para organizar mis recursos y personal en función de la llegada de los productos.
-Criterios de aceptación | - Mostrar lista ordenada por fecha.<br>- Incluir estado, fecha estimada y transportista.<br>- Carga en ≤2 segundos.
-Mock | mock
+Criterios de aceptación | - Mostrar lista ordenada por fecha.<br>- Incluir estado, fecha estimada y transportista.
+Mock | <img width="238" height="463" alt="Captura de pantalla 2025-08-10 a la(s) 5 16 47 p  m" src="https://github.com/user-attachments/assets/0cff42a5-73cd-4197-9b7e-c34b1e3c9efe" />
 
 ## Revisión
 
