@@ -1,14 +1,14 @@
 # Entrega Semana 1
 
 ## 1. Épicas y Features del componente Web
-- **Épica 1:** [Enlace a la épica 1](URL_EPICA_1_WEB)
-- **Épica 2:** [Enlace a la épica 2](URL_EPICA_2_WEB)
+- **Épica 1:** [Enlace a la épica 1](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP001-:-Gesti%C3%B3n-de-proveedores-y-cat%C3%A1logo-de-productos--(WEB))
+- **Épica 2:** [Enlace a la épica 2](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP002-:-(WEB)-%E2%80%93-Gesti%C3%B3n-de-vendedores-y-planes-de-venta)
 
 ### Features Web
-1. [Enlace a Feature 1](URL_FEATURE_1_WEB)
-2. [Enlace a Feature 2](URL_FEATURE_2_WEB)
-3. [Enlace a Feature 3](URL_FEATURE_3_WEB)
-4. [Enlace a Feature 4](URL_FEATURE_4_WEB)
+1. [Enlace a Feature 1](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/HU%E2%80%90001-(WEB)-%E2%80%90-Registro-de-proveedores)
+2. [Enlace a Feature 2](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/HU%E2%80%90002-(WEB)-:-Carga-de-productos)
+3. [Enlace a Feature 3](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/HU%E2%80%90003-(WEB)-%E2%80%93-Registro-de-vendedores)
+4. [Enlace a Feature 4](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/HU%E2%80%90004-(WEB)-%E2%80%93-Creaci%C3%B3n-de-planes-de-venta)
 
 ---
 
