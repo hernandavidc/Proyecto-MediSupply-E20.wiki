@@ -10,6 +10,6 @@
 - [CL-01 – Registro de cliente institucional](CL‐01-‐-Registrar-cliente-institucional)
 - [CL-02 – Creación de pedido](CL-02---Creacion-de-pedido)
 - [CL-03 – Consultar estado de un pedido](CL‐03-‐-Consultar-estado-de-un-pedido)
-- [CL-04 – Consulta de entregas programadas](CL-04---Consulta-de-entregas-programadas)
+- [CL-04 – Consultar entregas programadas](CL‐04-‐-Consultar-entregas-programadas)
 - [CL-05 – Registro de devoluciones o no conformidades](CL-05---Registro-de-devoluciones-o-no-conformidades)
 - [CL-06 – Reordenar productos frecuentes](CL-06---Reordenar-productos-frecuentes)
