@@ -1,8 +1,8 @@
-# CL-02 - Crear pedido
+# CL-02 - Crear pedido por parte del cliente
 
 Identificador | CL-02
 -- | --
-Nombre | Crear pedido
+Nombre | Crear pedido por parte del cliente
 Descripción | Como cliente institucional quiero crear pedidos desde la aplicación, para solicitar productos de forma autónoma y con confirmación inmediata de disponibilidad y entrega.
 Criterios de aceptación | - Validar disponibilidad en tiempo real.<br>- Confirmar recepción del pedido.
 Mock | ![MockUps - ProyectoFinal-CL-02](https://github.com/user-attachments/assets/2aa2527f-6f73-4f01-a74c-ca3c35671687)
