@@ -4,7 +4,7 @@ Identificador | CL-01
 -- | --
 Nombre | Registrar cliente
 Descripción | Como futuro cliente de MediSupply quiero registrarme de forma rápida y validada automáticamente, para poder comenzar a usar los productos que ofrece la empresa como proveedor de productos médicos.
-Criterios de aceptación | - Validación automática de identificación tributaria.<br>- Registro en ≤1 segundo.<br>- Datos mínimos: nombre, NIT, dirección, contacto.
+Criterios de aceptación | - Validación automática de identificación tributaria.<br>- Datos requeridos: nombre, NIT, dirección, contacto.
 Mock | <img width="227" height="462" alt="Captura de pantalla 2025-08-10 a la(s) 4 28 00 p  m" src="https://github.com/user-attachments/assets/2bc6fd9d-4004-4c24-9661-2c7e726f60f4" />
 
 
