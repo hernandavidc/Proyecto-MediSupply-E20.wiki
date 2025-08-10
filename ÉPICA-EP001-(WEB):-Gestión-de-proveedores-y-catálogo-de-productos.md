@@ -4,3 +4,8 @@ Nombre | Gestión de proveedores y catálogo de productos
 Descripción | Como administrador de MediSupply quiero registrar proveedores y cargar productos (individual y masivo) para mantener un portafolio consolidado que soporte compras, inventario y logística.
 Criterios de aceptación | - Submódulos: **Proveedores** y **Productos**.<br>- Validaciones bloqueantes en formularios y en carga masiva.<br>- Todas las operaciones registran **auditoría** (quién/cuándo/qué).<br>- SLA: altas/ediciones en ≤2 s; carga masiva en ≤3 s (según PDF).
 Mock | *Pendiente de diseño*
+
+## Historias de Usuario relacionadas
+
+- [HU-001 (WEB) - Registro de proveedores](HU_001_WEB)
+- [HU-002 (WEB) - Registro de vendedores](HU_002_WEB)
