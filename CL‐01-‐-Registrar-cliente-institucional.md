@@ -1,11 +1,12 @@
-# CL-01 - Registro de cliente institucional
+# CL-01 - Registrar cliente institucional
 
 Identificador | CL-01
 -- | --
-Nombre | Registro de cliente institucional
+Nombre | Registrar cliente institucional
 Descripción | Como cliente institucional quiero registrarme de forma rápida y validada automáticamente, para poder comenzar a realizar pedidos sin demoras administrativas.
 Criterios de aceptación | - Validación automática de identificación tributaria.<br>- Registro en ≤1 segundo.<br>- Datos mínimos: nombre, NIT, dirección, contacto.
-Mock | mock
+Mock | <img width="227" height="462" alt="Captura de pantalla 2025-08-10 a la(s) 4 28 00 p  m" src="https://github.com/user-attachments/assets/2bc6fd9d-4004-4c24-9661-2c7e726f60f4" />
+
 
 ## Revisión
 
