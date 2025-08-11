@@ -23,3 +23,4 @@
 | ----------- | ---------- | ------------- |
 | Completo    | El nombre debe representar una acción (Ej.: Registrar vendedores) | Adrián Becerra |
 |             | La enunciado de la historia se puede mejorar porque ya que el titulo habla de registrar vendedores, deberíamos dejar de lado la definición de que podemos actualizar también. U otra opción podría ser dividir la historia de usuario en registro y actualización. | Adrián Becerra |
+|             | Se podría manejar los SLA como requisitos de calidad | Adrián Becerra |
