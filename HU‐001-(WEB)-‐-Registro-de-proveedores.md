@@ -12,7 +12,7 @@ Mock |<img width="1024" height="1536" alt="image" src="https://github.com/user-a
 | Independiente           | La historia de usuario no tiene dependencias. | Adrián Becerra |
 | Negociable              | La historia de usuario esta sujeta a la negociación. | Adrián Becerra |
 | Valiosa                 | La historia de usuario agrega valor al negocio. | Adrián Becerra |
-| Estimable               | Para que la historia de usuario sea estimable es importante refinar los criterios de aceptación. | Adrián Becerra |
+| Estimable               | La historia de usuario tiene un alcance que se puede estimar. | Adrián Becerra |
 | Suficientemente pequeña | La historia de usuario tiene un alcance concreto y no es grande. | Adrián Becerra |
 | Testeable               | La historia de usuario se puede probar. | Adrián Becerra |
 
