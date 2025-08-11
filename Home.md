@@ -27,7 +27,7 @@
 - [CL-02 – Crear pedido por parte del cliente](CL‐02-‐-Crear-pedido-por-parte-del-cliente)
 - [CL-03 – Consultar estado de un pedido](CL‐03-‐-Consultar-estado-de-un-pedido)
 - [CL-04 – Consultar entregas programadas](CL‐04-‐-Consultar-entregas-programadas)
-- [CL-05 – Registrar devoluciones o no conformidades](CL-05---Registro-de-devoluciones-o-no-conformidades)
+- [CL-05 – Registrar devoluciones o no conformidades](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/CL%E2%80%9005-%E2%80%90-Registrar-devoluciones-o-no-conformidades)
 
 ---
 
