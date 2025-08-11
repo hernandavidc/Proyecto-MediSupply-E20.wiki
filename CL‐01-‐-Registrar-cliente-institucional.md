@@ -17,5 +17,5 @@
 | Negociable | La historia de usuario esta sujeta a la negociación. | Adrián Becerra |
 | Valiosa | La historia de usuario agrega valor al negocio. | Adrián Becerra |
 | Estimable | Para que la historia de usuario sea estimable es importante refinar los criterios de aceptación. | Adrián Becerra |
-| Suficientemente pequeña | La historia de usuario tiene un alcance concreto y no es grande. 
+| Suficientemente pequeña | La historia de usuario tiene un alcance concreto y no es grande. | Adrián Becerra |
 | Testeable | Apenas se pueda corregir los criterios de aceptación la historia tendrá la capacidad de ser probada. | Adrián Becerra |
