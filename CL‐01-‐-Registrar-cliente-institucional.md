@@ -16,6 +16,6 @@
 | Independiente | La historia de usuario no tiene dependencias | Adrián Becerra |
 | Negociable | La historia de usuario esta sujeta a la negociación. | Adrián Becerra |
 | Valiosa | La historia de usuario agrega valor al negocio. | Adrián Becerra |
-| Estimable | Para que la historia de usuario sea estimable es importante refinar los criterios de aceptación. | Adrián Becerra |
+| Estimable | La historia de usuario tiene el alcance necesario para que se pueda estimar. | Adrián Becerra |
 | Suficientemente pequeña | La historia de usuario tiene un alcance concreto y no es grande. | Adrián Becerra |
 | Testeable | Apenas se pueda corregir los criterios de aceptación la historia tendrá la capacidad de ser probada. | Adrián Becerra |
