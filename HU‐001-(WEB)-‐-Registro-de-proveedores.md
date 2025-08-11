@@ -21,3 +21,4 @@ Mock |<img width="1024" height="1536" alt="image" src="https://github.com/user-a
 | Atributo    | Comentario | Realizado por |
 | ----------- | ---------- | ------------- |
 | Completo    | El nombre debe representar una acción (Ej.: Registrar proveedores de forma individual) | Adrián Becerra |
+|             | Se podría manejar los SLA como requisitos de calidad | Adrián Becerra |
