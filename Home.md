@@ -10,7 +10,7 @@
 
 - [**Hoja de trabajo** (objetivos, restricciones, requisitos de calidad, épicas e historias de usuario en DevOps)](LINK_AQUI)
 
-- [Documento de estrategia de pruebas](Documento-estrategia-de-pruebas)
+- [Documento de estrategia de pruebas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/Documento-estrategia-de-pruebas)
 
 - [Visión de arquitectura](LINK_AQUI)
 
