@@ -10,7 +10,7 @@
 
 - [**Hoja de trabajo** (objetivos, restricciones, requisitos de calidad, épicas e historias de usuario en DevOps)](LINK_AQUI)
 
-- [Documento de estrategia de pruebas](LINK_AQUI)
+- [Documento de estrategia de pruebas](/documento-estrategia-pruebas)
 
 - [Visión de arquitectura](LINK_AQUI)
 
