@@ -337,12 +337,12 @@ Descripción de la distribución de esfuerzo durante las dos fases del proyecto,
 
 #### Asignación de Recursos por Actividad
 
-**Arquitecto Lead:** Coordinación, pruebas de concepto, validación arquitectónica
-**Especialista en Testing:** Framework de pruebas, automatización, CI/CD
-**Especialista en Performance:** Pruebas de carga, optimización, monitoreo
-**Especialista en Seguridad/QA:** Pruebas de seguridad, validación de calidad
+- **Arquitecto Lead:** Coordinación, pruebas de concepto, validación arquitectónica
+- **Especialista en Testing:** Framework de pruebas, automatización, CI/CD
+- **Especialista en Performance:** Pruebas de carga, optimización, monitoreo
+- **Especialista en desarrollo:** Pruebas de seguridad, validación de calidad
 
 Durante la Fase 2, los roles se adaptan al desarrollo:
-**Tech Lead:** Coordinación técnica, integración, arquitectura de implementación
-**Backend Developer:** APIs, lógica de negocio, pruebas unitarias backendm, testing automatizado, validación end-to-end
-**Frontend Developer:** Interfaces, UX, pruebas unitarias frontend, testing automatizado, validación end-to-end
+- **Tech Lead:** Coordinación técnica, integración, arquitectura de implementación
+- **Backend Developer:** APIs, lógica de negocio, pruebas unitarias backendm, testing automatizado, validación end-to-end
+- **Frontend Developer:** Interfaces, UX, pruebas unitarias frontend, testing automatizado, validación end-to-end
