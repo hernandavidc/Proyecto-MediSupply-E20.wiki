@@ -35,3 +35,23 @@ MediSupply es una plataforma tecnológica integral que optimiza la cadena de sum
 - Creación de pedido
 - Consulta de los estados de los pedidos
 - Consulta de las entregas programadas
+
+### 1.5 Diagrama de Arquitectura
+*[Link al diagrama de arquitectura - Se proporcionará durante la fase de arquitectura]*
+
+Se recomienda agregar un link al diagrama cuando el tamaño de este no permita su correcta visualización en este documento.
+
+### 1.6 Diagrama de Contexto
+*[Link al diagrama de contexto - Se proporcionará durante la fase de arquitectura]*
+
+Se recomienda agregar un link al diagrama cuando el tamaño de este no permita su correcta visualización en este documento.
+
+### 1.7 Modelo de Datos
+*[Link al modelo de datos - Se proporcionará durante la fase de arquitectura]*
+
+Se recomienda agregar un link al diagrama cuando el tamaño de este no permita su correcta visualización en este documento.
+
+### 1.8 Modelo de GUI
+*[Link al modelo de GUI - Se proporcionará durante la fase de arquitectura]*
+
+Se recomienda agregar un link al diagrama cuando el tamaño de este no permita su correcta visualización en este documento.
