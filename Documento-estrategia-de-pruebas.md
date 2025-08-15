@@ -37,21 +37,38 @@ MediSupply es una plataforma tecnológica integral que optimiza la cadena de sum
 - Consulta de las entregas programadas
 
 ### 1.5 Diagrama de Arquitectura
-*[Link al diagrama de arquitectura - Se proporcionará durante la fase de arquitectura]*
-
-Se recomienda agregar un link al diagrama cuando el tamaño de este no permita su correcta visualización en este documento.
+*[Link al diagrama de arquitectura]*
 
 ### 1.6 Diagrama de Contexto
-*[Link al diagrama de contexto - Se proporcionará durante la fase de arquitectura]*
-
-Se recomienda agregar un link al diagrama cuando el tamaño de este no permita su correcta visualización en este documento.
+*[Link al diagrama de contexto]*
 
 ### 1.7 Modelo de Datos
-*[Link al modelo de datos - Se proporcionará durante la fase de arquitectura]*
-
-Se recomienda agregar un link al diagrama cuando el tamaño de este no permita su correcta visualización en este documento.
+*[Link al modelo de datos]*
 
 ### 1.8 Modelo de GUI
-*[Link al modelo de GUI - Se proporcionará durante la fase de arquitectura]*
+*[Link al modelo de GUI]*
 
-Se recomienda agregar un link al diagrama cuando el tamaño de este no permita su correcta visualización en este documento.
+## 2. Contexto de la estrategia de pruebas
+
+### 2.1 Objetivos
+
+Establecer cuáles son los objetivos que se esperan alcanzar durante el periodo de pruebas del sistema MediSupply:
+
+**Enfoque Funcional:**
+- Validar el cumplimiento del 100% de las funcionalidades mínimas especificadas para el prototipo
+- Verificar la correcta integración entre módulos web y aplicaciones móviles
+- Asegurar el correcto funcionamiento de los flujos críticos de negocio (registro de proveedores, gestión de pedidos, rutas de entrega)
+
+**Enfoque No Funcional:**
+- Verificar cumplimiento de requisitos de rendimiento: consultas ≤2 segundos, localización de productos ≤1 segundo, procesamiento de 100-400 pedidos/minuto
+- Validar disponibilidad del sistema ≥99.95% durante las demostraciones
+- Asegurar escalabilidad para soportar crecimiento proyectado (100% en productos activos, 300% en transacciones)
+
+**Enfoque en Detección de Defectos:**
+- Identificar y resolver defectos críticos que puedan comprometer la demostración
+- Establecer baseline de calidad para fases posteriores del proyecto
+
+**Enfoque en Cobertura:**
+- Alcanzar ≥80% de cobertura de código en pruebas unitarias
+- Cubrir 100% de los casos de uso críticos definidos para el prototipo
+- Implementar pruebas e2e para validar integración entre módulos web y aplicaciones móviles
