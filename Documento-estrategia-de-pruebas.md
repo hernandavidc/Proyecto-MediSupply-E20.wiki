@@ -72,3 +72,24 @@ Establecer cuáles son los objetivos que se esperan alcanzar durante el periodo 
 - Alcanzar ≥80% de cobertura de código en pruebas unitarias
 - Cubrir 100% de los casos de uso críticos definidos para el prototipo
 - Implementar pruebas e2e para validar integración entre módulos web y aplicaciones móviles
+
+### 2.2 Duración de la iteración de pruebas
+
+**Cronograma General:** 16 semanas divididas en 2 fases (Agosto 2025 - Diciembre 2025)
+
+**Fase 1 - Arquitectura (Semanas 1-8):**
+- Duración: 8 semanas (160 horas totales)
+- Horario: 4 horas/día, 5 días/semana por persona
+- Actividades de pruebas: Definición de estrategia, setup de herramientas, pruebas de concepto arquitectónico
+
+**Fase 2 - Desarrollo y Testing (Semanas 9-16):**
+- Duración: 8 semanas (160 horas totales)
+- Horario: 4 horas/día, 5 días/semana por persona
+- Actividades de pruebas: Ejecución de pruebas unitarias, integración, sistema y aceptación
+
+**Distribución Semanal Detallada:**
+- Semanas 1-4: Diseño de casos de prueba y configuración de infraestructura
+- Semanas 5-8: Pruebas de concepto y validación arquitectónica
+- Semanas 9-12: Pruebas continuas durante desarrollo (unitarias, usabilidad e integración)
+- Semanas 13-15: Pruebas de sistema, seguridad y rendimiento
+- Semana 16: Pruebas de aceptación final y preparación para demostración
