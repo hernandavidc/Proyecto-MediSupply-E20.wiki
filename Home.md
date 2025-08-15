@@ -6,22 +6,17 @@
 ### [1.1.1.1. Documento de gestión de alcance](https://uniandes-my.sharepoint.com/:b:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/1.1.1.1%20-%20Documento%20de%20gesti%C3%B3n%20del%20alcance.pdf?csf=1&web=1&e=2TnQzM)
 
 # Entrega Semana 2
-- **Documento de alcance**  
-  [Ver documento](https://uniandes-my.sharepoint.com/:b:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/1.1.1.1%20-%20Documento%20de%20gesti%C3%B3n%20del%20alcance.pdf?csf=1&web=1&e=2TnQzM)
+- [Documento de alcance](https://uniandes-my.sharepoint.com/:b:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/1.1.1.1%20-%20Documento%20de%20gesti%C3%B3n%20del%20alcance.pdf?csf=1&web=1&e=2TnQzM)
 
-- **Hoja de trabajo** (objetivos, restricciones, requisitos de calidad, épicas e historias de usuario en DevOps)  
-  [Ver documento](LINK_AQUI)
+- [**Hoja de trabajo** (objetivos, restricciones, requisitos de calidad, épicas e historias de usuario en DevOps)](LINK_AQUI)
 
-- **Documento de estrategia de pruebas**  
-  [Ver documento](LINK_AQUI)
+- [Documento de estrategia de pruebas](LINK_AQUI)
 
-- **Visión de arquitectura**  
-  [Ver documento](LINK_AQUI)
+- [Visión de arquitectura](LINK_AQUI)
 
 ## 📊 Herramientas de Seguimiento
 
-- **Tablero del proyecto**  
-  [Acceder al tablero](https://github.com/users/hernandavidc/projects/1)
+- [Tablero del proyecto](https://github.com/users/hernandavidc/projects/1)
 
 # Entrega Semana 1
 
