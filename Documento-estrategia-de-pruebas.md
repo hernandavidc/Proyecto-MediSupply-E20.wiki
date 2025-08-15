@@ -93,3 +93,77 @@ Establecer cuáles son los objetivos que se esperan alcanzar durante el periodo 
 - Semanas 9-12: Pruebas continuas durante desarrollo (unitarias, usabilidad e integración)
 - Semanas 13-15: Pruebas de sistema, seguridad y rendimiento
 - Semana 16: Pruebas de aceptación final y preparación para demostración
+
+### 2.3 Presupuesto de pruebas
+
+#### 2.3.1 Recursos Humanos
+
+**Equipo de Arquitectura (Fase 1 - Semanas 1-8):**
+- **4 Arquitectos de Software** (160 horas totales)
+- **Experiencia requerida:**
+  - Mínimo 5 años en desarrollo de sistemas empresariales
+  - Experiencia en arquitecturas de microservicios y APIs REST
+  - Conocimiento en frameworks de testing (Jest, JUnit, Selenium)
+  - Experiencia en sistemas de supply chain o ERP
+  - Conocimiento en normativas del sector salud (deseable)
+
+**Roles específicos:**
+- **Arquitecto Lead:** Coordinación general y decisiones técnicas
+- **Especialista en Testing:** Diseño de estrategias y automatización
+- **Especialista en Performance:** Optimización y pruebas de carga
+- **Especialista en Desarrollo:** Implementación de controles de seguridad
+
+**Equipo de Desarrollo (Fase 2 - Semanas 9-16):**
+- **4 Desarrolladores Full-Stack** (160 horas totales)
+- **Experiencia requerida:**
+  - Mínimo 3 años en desarrollo web y móvil
+  - Experiencia en TDD/BDD y testing automatizado
+  - Conocimiento en tecnologías seleccionadas por el equipo
+  - Experiencia en CI/CD y DevOps
+
+**Roles específicos:**
+- **Tech Lead:** Coordinación técnica y arquitectura de la solución
+- **Backend Developer:** APIs, base de datos, lógica de negocio
+- **Frontend Developer:** Interfaces web y móviles
+
+**Tiempo disponible:** 4 horas/día por persona, dedicación 100% al proyecto
+
+#### 2.3.2 Recursos Computacionales
+
+**Infraestructura de Desarrollo:**
+- 4 estaciones de trabajo de desarrollo (mínimo 16GB RAM, SSD)
+- Acceso a servicios en la nube (según stack tecnológico seleccionado)
+- Repositorio Git con CI/CD configurado
+
+**Infraestructura de Testing:**
+- Ambientes de desarrollo en local y staging en la nube
+- Servidores para aplicación web (escalables según demanda)
+- Base de datos con capacidad para datos sintéticos de prueba
+- Load balancers y servicios de monitoreo
+
+**Dispositivos para Testing Móvil:**
+- Dispositivos Android: Emulador Google Pixel
+- Emuladores/simuladores para testing automatizado
+
+**Herramientas de Testing:**
+- Frameworks de testing automatizado (open source prioritario)
+- Herramientas de performance testing (JMeter)
+- Herramientas de análisis de código y seguridad
+- Servicios de integración continua
+
+#### 2.3.3 Recursos Económicos para la contratación de servicios/personal
+
+**Servicios en la Nube:**
+- Estimado según el stack tecnológico seleccionado por el equipo
+- Prioridad en servicios con tier gratuito o de bajo costo
+- Escalabilidad bajo demanda para demos y testing de carga
+
+**Licencias de Software:**
+- Prioridad en herramientas open source
+- Licencias de desarrollo gratuitas cuando estén disponibles
+- Servicios de testing en la nube (con límites de uso apropiados)
+
+**Servicios de Terceros:**
+- APIs de validación de datos (si requeridas y costo-efectivas)
+- Servicios de notificaciones (con tier gratuito)
+- Servicios de mapas y geolocalización (Google Maps API tier gratuito)
