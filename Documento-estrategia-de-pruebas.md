@@ -167,3 +167,182 @@ Establecer cuáles son los objetivos que se esperan alcanzar durante el periodo 
 - APIs de validación de datos (si requeridas y costo-efectivas)
 - Servicios de notificaciones (con tier gratuito)
 - Servicios de mapas y geolocalización (Google Maps API tier gratuito)
+
+### 2.4 TNT (Técnicas, Niveles y Tipos) de pruebas
+
+#### Técnicas de Prueba
+
+**Caja Negra** - *Objetivo: Validación funcional sin conocimiento del código interno*
+- Aplicación: Testing de interfaces de usuario web y móvil
+- Casos de uso: Validación de flujos de registro de proveedores, creación de pedidos
+- Relación con objetivos: Asegura cumplimiento de requisitos funcionales (Sección 2.1)
+
+**Caja Blanca** - *Objetivo: Validación estructural del código*
+- Aplicación: Testing unitario de componentes críticos
+- Casos de uso: Algoritmos de generación de rutas, lógica de inventario
+- Relación con objetivos: Contribuye a la meta de 80% cobertura de código (Sección 2.1)
+
+**Caja Gris** - *Objetivo: Combinación de validación funcional y estructural*
+- Aplicación: Testing de integración entre módulos
+- Casos de uso: Sincronización web-móvil, integración con APIs externas
+- Relación con objetivos: Valida integración correcta entre componentes (Sección 2.1)
+
+#### Niveles de Prueba
+**Unitarias** - *Objetivo: Validación de componentes individuales*
+- Aplicación: Funciones, métodos, componentes aislados
+- Alcance: Lógica de negocio, utilidades, validadores
+- Relación con objetivos: Base para cobertura de código ≥80% (Sección 2.1)
+
+**Integración** - *Objetivo: Validación de interfaces entre componentes*
+- Aplicación: APIs, comunicación entre módulos, base de datos
+- Alcance: Web-móvil sync, integración con servicios externos
+- Relación con objetivos: Asegura funcionamiento conjunto de componentes (Sección 2.1)
+
+**Sistema** - *Objetivo: Validación del sistema completo*
+- Aplicación: Flujos end-to-end, escenarios de negocio completos
+- Alcance: Todas las funcionalidades core en ambiente integrado
+- Relación con objetivos: Valida 100% de funcionalidades mínimas (Sección 2.1)
+
+**Aceptación** - *Objetivo: Validación de requisitos de negocio*
+- Aplicación: Casos de uso con stakeholders, criterios de aceptación
+- Alcance: Demostración final, validación con usuarios representativos
+- Relación con objetivos: Confirma viabilidad para demostración a inversionistas (Sección 2.1)
+
+#### Tipos de Prueba
+
+**Funcionales** - *Objetivo: Validación de comportamiento esperado*
+- Aplicación: Todas las funcionalidades core especificadas
+- Alcance: Registro, consultas, creación de pedidos, generación de rutas
+- Relación con objetivos: Core del cumplimiento de funcionalidades mínimas (Sección 2.1)
+
+**Performance** - *Objetivo: Validación de requisitos de rendimiento*
+- Aplicación: Consultas ≤2 segundos, 100-400 pedidos/minuto
+- Alcance: APIs críticas, consultas de inventario, procesamiento de pedidos
+- Relación con objetivos: Cumplimiento de SLAs específicos (Sección 2.1)
+
+**Seguridad** - *Objetivo: Validación de controles de seguridad*
+- Aplicación: Autenticación, autorización, cifrado de datos
+- Alcance: APIs, interfaces de usuario, almacenamiento de datos
+- Relación con objetivos: Requisito crítico para sistemas médicos (Sección 2.1)
+
+**Usabilidad** - *Objetivo: Validación de experiencia de usuario*
+- Aplicación: Interfaces web y móviles
+- Alcance: Navegación intuitiva, eficiencia de tareas
+- Relación con objetivos: Asegura adopción efectiva por usuarios finales (Sección 2.1)
+
+**Compatibilidad** - *Objetivo: Validación en diferentes plataformas*
+- Aplicación: Navegadores web, dispositivos móviles
+- Alcance: Chrome, Firefox, Safari, Android, iOS
+- Relación con objetivos: Maximiza alcance de la solución (Sección 2.1)
+
+**Regresión** - *Objetivo: Validación de que cambios no rompen funcionalidad existente*
+- Aplicación: Suite automatizada de casos críticos
+- Alcance: Funcionalidades previamente validadas
+- Relación con objetivos: Mantiene calidad durante desarrollo iterativo (Sección 2.1)
+
+### 2.5 Distribución de Esfuerzo
+
+Descripción de la distribución de esfuerzo durante las dos fases del proyecto, considerando la metodología iterativa y los recursos disponibles:
+
+#### Fase 1 - Arquitectura (Semanas 1-8) - 40% del esfuerzo total
+
+**Semanas 1-2: Setup y Planificación (25% de Fase 1)**
+- **Recursos:** 4 arquitectos × 04 horas = 160 horas
+- **Actividades TNT:**
+ - Finalización de casos de prueba unitarias y de integración
+ - Setup de herramientas de testing automatizado
+ - Configuración de CI/CD pipeline
+- **Entregables:** Infrastructure as Code, casos de prueba base documentados
+
+**Semanas 3-4: Pruebas de Concepto (30% de Fase 1)**
+- **Recursos:** 4 arquitectos × 40 horas = 160 horas
+- **Actividades TNT:**
+ - Pruebas de concepto de componentes críticos (caja blanca)
+ - Validación de performance en arquitectura propuesta
+ - Testing de integración con servicios externos simulados
+- **Entregables:** POCs validados, métricas de performance base
+
+**Semanas 5-6: Implementación de Testing Framework (25% de Fase 1)**
+- **Recursos:** 4 arquitectos × 40 horas = 160 horas
+- **Actividades TNT:**
+ - Implementación de framework de pruebas unitarias
+ - Setup de herramientas de pruebas de performance
+ - Configuración de entornos de testing
+- **Entregables:** Framework de testing operativo, ambientes configurados
+
+**Semanas 7-8: Validación y Documentación (20% de Fase 1)**
+- **Recursos:** 4 arquitectos × 40 horas = 160 horas
+- **Actividades TNT:**
+ - Validación completa de la arquitectura mediante pruebas
+ - Documentación de estándares y procesos de testing
+ - Handover al equipo de desarrollo
+- **Entregables:** Documentación técnica, baseline de calidad establecido
+
+#### Fase 2 - Desarrollo y Testing (Semanas 9-16) - 60% del esfuerzo total
+
+**Semanas 9-10: Desarrollo con Testing Continuo (25% de Fase 2)**
+- **Recursos:** 4 desarrolladores × 40 horas = 160 horas
+- **Actividades TNT:**
+ - Pruebas unitarias continuas (TDD approach)
+ - Pruebas de integración entre módulos en desarrollo
+ - Setup de testing automatizado para módulos web
+- **Distribución de esfuerzo:** 60% desarrollo, 40% testing
+- **Entregables:** Módulos web básicos con suite de pruebas
+
+**Semanas 11-12: Desarrollo Móvil y Testing de Sistema (30% de Fase 2)**
+- **Recursos:** 4 desarrolladores × 40 horas = 160 horas
+- **Actividades TNT:**
+ - Desarrollo de aplicaciones móviles con testing unitario
+ - Pruebas de sistema end-to-end (caja negra)
+ - Testing de sincronización web-móvil (caja gris)
+- **Distribución de esfuerzo:** 50% desarrollo, 50% testing
+- **Entregables:** Aplicaciones móviles, casos end-to-end automatizados
+
+**Semanas 13-14: Testing No Funcional (25% de Fase 2)**
+- **Recursos:** 4 desarrolladores × 40 horas = 160 horas
+- **Actividades TNT:**
+ - Pruebas de performance y carga
+ - Pruebas de seguridad y penetración
+ - Testing de usabilidad con usuarios representativos
+- **Distribución de esfuerzo:** 30% desarrollo, 70% testing
+- **Entregables:** Validación de requisitos no funcionales
+
+**Semanas 15-16: Testing de Aceptación y Entrega (20% de Fase 2)**
+- **Recursos:** 4 desarrolladores × 40 horas = 160 horas
+- **Actividades TNT:**
+ - Pruebas de aceptación actuando como stakeholders
+ - Testing exploratorio final
+ - Pruebas de regresión completa
+ - Preparación de demostración
+- **Distribución de esfuerzo:** 20% desarrollo, 80% testing
+- **Entregables:** Prototipo aprobado, documentación de testing
+
+#### Distribución por Tipo de Actividad TNT (Total 16 semanas)
+
+**Pruebas Automatizadas (60% del esfuerzo total):**
+- Unitarias: 20% - Continuas durante desarrollo
+- Integración: 15% - Fases de integración de módulos
+- Sistema automatizado: 15% - Casos críticos automatizados
+- Performance: 10% - Validación de SLAs
+
+**Pruebas Manuales (25% del esfuerzo total):**
+- Exploratorias: 10% - Sesiones estructuradas semanales
+- Usabilidad: 8% - Testing con usuarios reales
+- Aceptación: 7% - Validación final con stakeholders
+
+**Setup y Mantenimiento (15% del esfuerzo total):**
+- Configuración de herramientas: 8%
+- Mantenimiento de ambientes: 4%
+- Documentación y reportes: 3%
+
+#### Asignación de Recursos por Actividad
+
+**Arquitecto Lead:** Coordinación, pruebas de concepto, validación arquitectónica
+**Especialista en Testing:** Framework de pruebas, automatización, CI/CD
+**Especialista en Performance:** Pruebas de carga, optimización, monitoreo
+**Especialista en Seguridad/QA:** Pruebas de seguridad, validación de calidad
+
+Durante la Fase 2, los roles se adaptan al desarrollo:
+**Tech Lead:** Coordinación técnica, integración, arquitectura de implementación
+**Backend Developer:** APIs, lógica de negocio, pruebas unitarias backendm, testing automatizado, validación end-to-end
+**Frontend Developer:** Interfaces, UX, pruebas unitarias frontend, testing automatizado, validación end-to-end
