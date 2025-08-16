@@ -43,7 +43,7 @@ MediSupply es una plataforma tecnológica integral que optimiza la cadena de sum
 *[Link al diagrama de contexto]*
 
 ### 1.7 Modelo de Datos
-*[Link al modelo de datos]*
+![modelado_de_datos drawio](https://github.com/user-attachments/assets/6d0f2093-5303-46a2-b047-c49433005e7a)
 
 ### 1.8 Modelo de GUI
 *[Link al modelo de GUI]*
