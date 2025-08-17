@@ -37,7 +37,7 @@ MediSupply es una plataforma tecnológica integral que optimiza la cadena de sum
 - Consulta de las entregas programadas
 
 ### 1.5 Diagrama de Arquitectura
-*[Link al diagrama de arquitectura]*
+<img width="3840" height="1779" alt="Untitled diagram _ Mermaid Chart-2025-08-17-232220" src="https://github.com/user-attachments/assets/36b8806f-ac71-4fef-af6a-bf91568d595b" />
 
 ### 1.6 Diagrama de Contexto
 Se comparte el [link editable en Draw.io](https://drive.google.com/file/d/1vvIrNlyuhTzc9GbftqbcmBvheAag0NdI/view?usp=sharing) y el [fichero PNG](https://drive.google.com/file/d/1zutw2srreS-yfGzlHRuoy53h4O3QHFbE/view?usp=sharing)
