@@ -1,11 +1,9 @@
 # Entrega Semana 2
 - [Documento de alcance](https://uniandes-my.sharepoint.com/:w:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/1.1.1.2%20-%20Documento%20de%20gesti%C3%B3n%20del%20alcance.docx?d=w551d830330e04a09bc3ff85fb3baeda8&csf=1&web=1&e=rQOmgC)
 
-- [**Hoja de trabajo** (objetivos, restricciones, requisitos de calidad, épicas e historias de usuario en DevOps)](LINK_AQUI)
-
 - [Documento de estrategia de pruebas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/Documento-estrategia-de-pruebas)
 
-- [Visión de arquitectura](LINK_AQUI)
+- [Visión de arquitectura](https://uniandes-my.sharepoint.com/:w:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/2.2.1%20-%20Documento%20de%20visi%C3%B3n%20de%20arquitectura.docx?d=w30c18645c6e94f8bb7ef216923e74228&csf=1&web=1&e=RcwXem)
 
 ## 📊 Herramientas de Seguimiento
 
