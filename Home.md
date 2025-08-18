@@ -1,10 +1,3 @@
-# Documentación
-
-## 1. Gerencia de proyectos
-### 1.1. Planeación
-### 1.1.1. Plan de dirección del proyecto
-### [1.1.1.1. Documento de gestión de alcance](https://uniandes-my.sharepoint.com/:b:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/1.1.1.1%20-%20Documento%20de%20gesti%C3%B3n%20del%20alcance.pdf?csf=1&web=1&e=2TnQzM)
-
 # Entrega Semana 2
 - [Documento de alcance](https://uniandes-my.sharepoint.com/:b:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/1.1.1.1%20-%20Documento%20de%20gesti%C3%B3n%20del%20alcance.pdf?csf=1&web=1&e=2TnQzM)
 
