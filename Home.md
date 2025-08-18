@@ -1,5 +1,5 @@
 # Entrega Semana 2
-- [Documento de alcance](https://uniandes-my.sharepoint.com/:b:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/1.1.1.1%20-%20Documento%20de%20gesti%C3%B3n%20del%20alcance.pdf?csf=1&web=1&e=2TnQzM)
+- [Documento de alcance](https://uniandes-my.sharepoint.com/:w:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Documentaci%C3%B3n/1.1.1.2%20-%20Documento%20de%20gesti%C3%B3n%20del%20alcance.docx?d=w551d830330e04a09bc3ff85fb3baeda8&csf=1&web=1&e=rQOmgC)
 
 - [**Hoja de trabajo** (objetivos, restricciones, requisitos de calidad, épicas e historias de usuario en DevOps)](LINK_AQUI)
 
