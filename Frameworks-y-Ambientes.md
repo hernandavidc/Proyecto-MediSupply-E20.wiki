@@ -1,6 +1,6 @@
 ## Framework para pruebas
 
-- Herramientas de testing:
+### Herramientas:
 > - JMeter
 > - Cypress
 > - Jest
