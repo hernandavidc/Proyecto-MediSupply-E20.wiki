@@ -6,7 +6,9 @@
 | Descripción | Como futuro cliente de MediSupply quiero registrarme de forma rápida y validada automáticamente, para poder comenzar a usar los productos que ofrece la empresa como proveedor de productos médicos.
 | Criterios de aceptación | Validación automática de identificación tributaria. Apenas se escriba el NIT del cliente, el sistema consultará el sistema encargado de registrar las empresas en el país para validar la existencia de la empresa. |
 |                         | Datos requeridos: nombre, NIT, dirección, contacto. |
-| Mock | <img width="227" height="462" alt="Captura de pantalla 2025-08-10 a la(s) 4 28 00 p  m" src="https://github.com/user-attachments/assets/2bc6fd9d-4004-4c24-9661-2c7e726f60f4" />
+| Mock | <img width="227" height="462" alt="Captura de pantalla 2025-08-10 a la(s) 4 28 00 p  m" src="https://github.com/user-attachments/assets/2bc6fd9d-4004-4c24-9661-2c7e726f60f4" /> |
+| Puntos de historia | 8 |
+| Responsable |  |
 
 
 ## Revisión
