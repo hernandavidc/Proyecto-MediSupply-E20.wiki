@@ -5,7 +5,9 @@ Identificador | FV-05
 Nombre | Recomendar productos
 Descripción | Como vendedor quiero recibir recomendaciones de productos basadas en el perfil y contexto del cliente, para incrementar el valor de cada pedido y atender necesidades específicas de forma proactiva.
 Criterios de aceptación | - El algoritmo debe considerar ubicación, historial de compras y eventos sanitarios.<br>- Debe permitir aceptar o descartar recomendaciones.
-Mock | <img width="1033" height="595" alt="Captura de pantalla 2025-08-10 a la(s) 5 57 17 p  m" src="https://github.com/user-attachments/assets/c2e5f8c4-8e58-4829-9838-fb2e9ecb7021" />
+Mock | <img width="1033" height="595" alt="Captura de pantalla 2025-08-10 a la(s) 5 57 17 p  m" src="https://github.com/user-attachments/assets/c2e5f8c4-8e58-4829-9838-fb2e9ecb7021" /> |
+| Puntos de historia | 13 |
+| Responsable |  |
 
 ## Revisión
 
