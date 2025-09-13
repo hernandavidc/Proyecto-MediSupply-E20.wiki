@@ -10,7 +10,7 @@
 
 ### Features Web
 1. [MSCM-HU‐001-WEB ‐ Registrar proveedor](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90001%E2%80%90WEB-%E2%80%90-Registrar-proveedor)
-2. [HU‐002 - Carga de productos](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/HU%E2%80%90002-(WEB)-:-Carga-de-productos)
+2. [MSCM-HU‐002-WEB - Cargar productos](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90002%E2%80%90WEB-%E2%80%90-Cargar-productos)
 3. [HU‐003 – Registro de vendedores](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/HU%E2%80%90003-(WEB)-%E2%80%93-Registro-de-vendedores)
 4. [HU‐004 – Creación de planes de venta](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/HU%E2%80%90004-(WEB)-%E2%80%93-Creaci%C3%B3n-de-planes-de-venta)
 
