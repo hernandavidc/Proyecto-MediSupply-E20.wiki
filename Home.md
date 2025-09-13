@@ -30,7 +30,7 @@
 - [MSCM-HU-CL‐002-MOV ‐ Crear pedido por parte del cliente](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90002%E2%80%90MOV-%E2%80%90-Crear-pedido-por-parte-del-cliente)
 - [MSCM-HU-CL-003-MOV – Consultar estado de un pedido](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90003%E2%80%90MOV-%E2%80%90-Consultar-estado-de-un-pedido)
 - [MSCM-HU-CL-004-MOV – Consultar entregas programadas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90004%E2%80%90MOV-%E2%80%90-Consultar-entregas-programadas)
-- [CL-05 – Registrar devoluciones o no conformidades](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/CL%E2%80%9005-%E2%80%90-Registrar-devoluciones-o-no-conformidades)
+- [MSCM-HU-CL‐005-MOV ‐ Registrar devoluciones o no conformidades](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90005%E2%80%90MOV-%E2%80%90-Registrar-devoluciones-o-no-conformidades)
 
 ---
 
