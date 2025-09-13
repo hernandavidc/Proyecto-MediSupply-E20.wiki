@@ -23,7 +23,7 @@
 ### Features Móvil 📱
 - [MSCM-FV‐001-MOV – Consultar clientes asignados](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90FV%E2%80%90001%E2%80%90MOV-%E2%80%93-Consultar-clientes-asignados)
 - [MSCM-HU-FV‐002-MOV ‐ Consultar ruta de visitas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90002%E2%80%90MOV-%E2%80%90-Consultar-ruta-de-visitas)
-- [MSCM-HU-FV-03-MOV – Registrar visita](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90003%E2%80%90MOV-%E2%80%90-Registrar-visita)
+- [MSCM-HU-FV-003-MOV – Registrar visita](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90003%E2%80%90MOV-%E2%80%90-Registrar-visita)
 - [FV-04 – Crear pedido en línea](FV-04---Crear-pedido-en-linea)
 - [FV-05 – Recomendar productos](FV-05---Recomendar-productos)
 - [CL-01 – Registrar cliente institucional](CL‐01-‐-Registrar-cliente-institucional)
