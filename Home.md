@@ -21,7 +21,7 @@
 - **Épica 2:** [EP004 - Módulo cliente](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP004:-Modulo-cliente-(Movil))
 
 ### Features Móvil 📱
-- [MSCM-FV‐001-MOVIL – Consultar clientes asignados](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90FV%E2%80%90001%E2%80%90MOV-%E2%80%93-Consultar-clientes-asignados)
+- [MSCM-FV‐001-MOV – Consultar clientes asignados](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90FV%E2%80%90001%E2%80%90MOV-%E2%80%93-Consultar-clientes-asignados)
 - [MSCM-HU-FV‐002-MOV ‐ Consultar ruta de visitas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90002%E2%80%90MOV-%E2%80%90-Consultar-ruta-de-visitas)
 - [FV-03 – Registrar visita](FV‐03-‐-Registrar-visita)
 - [FV-04 – Crear pedido en línea](FV-04---Crear-pedido-en-linea)
