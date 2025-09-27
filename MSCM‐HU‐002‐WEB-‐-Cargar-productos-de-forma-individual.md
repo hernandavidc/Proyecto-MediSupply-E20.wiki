@@ -15,20 +15,23 @@
     <th>Criterios de aceptación</th>
     <td>
       <strong>Formulario (registro individual) / Datos de entrada</strong><br>
-<ul>
-  <li><code>SKU</code>: (texto de tipo alfanumérico)</li>
-  <li><code>nombre_producto</code>: (texto)</li>
-  <li><code>proveedor_id</code> (select; proveedor existente)</li>
-  <li><code>ficha_tecnica_archivo</code> (archivo PDF) <em>o</em> <code>ficha_tecnica_url</code> (URL)</li>
-  <li><code>condicion_almacenamiento</code> (select: <strong>2–8°C, -20°C, -80°C, Ambiente</strong>)</li>
-  <li><code>valor_unitario_usd</code> (decimal > 0)</li>
-  <li><code>certificaciones_sanitarias[]</code> (multi-select: <strong>FDA, EMA, INVIMA, DIGEMID, COFEPRIS</strong>)</li>
-  <li><code>tiempo_entrega_estandar_dias</code> (entero ≥0)</li>
-</ul>
-
-
-<strong>Carga masiva (CSV/Excel) / Columnas requeridas</strong><br>
-      - <code>sku</code>, <code>nombre_producto</code>, <code>proveedor_id</code>, <code>condicion_almacenamiento</code>, <code>valor_unitario_usd</code>, <code>certificaciones_sanitarias</code> <em>(lista separada por “;”)</em>, <code>tiempo_entrega_estandar_dias</code>, <code>ficha_tecnica_url</code> <em>(opcional)</em><br>
+      <ul>
+        <li><code>SKU</code>: Texto de tipo alfanumérico</li>
+        <li><code>Nombre del producto</code>: Texto</li>
+        <li><code>Proveedor</code>: Lista desplegable con los proveedores registrados en el sistema</li>
+        <li><code>Ficha técnica</code>:
+          <ul>
+            <li>Puede ser un archivo en PDF con la información técnica del producto.</li>
+            <li>Puede ser una URL que rediriga a la página donde se encuentre la información referente a la ficha técnica del producto.</li>
+          </ul>
+        </li>
+        <li><code>condicion_almacenamiento</code> (select: <strong>2–8°C, -20°C, -80°C, Ambiente</strong>)</li>
+        <li><code>valor_unitario_usd</code> (decimal > 0)</li>
+        <li><code>certificaciones_sanitarias[]</code> (multi-select: <strong>FDA, EMA, INVIMA, DIGEMID, COFEPRIS</strong>)</li>
+        <li><code>tiempo_entrega_estandar_dias</code> (entero ≥0)</li>
+      </ul>
+      <strong>Carga masiva (CSV/Excel) / Columnas requeridas</strong><br>
+            - <code>sku</code>, <code>nombre_producto</code>, <code>proveedor_id</code>, <code>condicion_almacenamiento</code>, <code>valor_unitario_usd</code>, <code>certificaciones_sanitarias</code> <em>(lista separada por “;”)</em>, <code>tiempo_entrega_estandar_dias</code>, <code>ficha_tecnica_url</code> <em>(opcional)</em><br>
 
 <strong>Validaciones</strong><br>
 <ul>
