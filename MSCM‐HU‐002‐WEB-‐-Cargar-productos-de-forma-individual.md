@@ -1,11 +1,74 @@
-| Identificador | HU-002 |
-| -- | -- |
-| Nombre | Cargar productos de forma individual |
-Descripción | Como administrador quiero registrar productos de forma individual para consolidar el catálogo con la información técnica y regulatoria requerida de los productos ofrecidos por un proveedor.
-Criterios de aceptación | **Formulario (alta individual) / Inputs**<br>- `sku` (texto; referencia del producto/“SKU” indicado en el PDF)<br>- `nombre_producto` (texto)<br>- `proveedor_id` (select; proveedor existente)<br>- `ficha_tecnica_archivo` (archivo PDF) *o* `ficha_tecnica_url` (URL)<br>- `condicion_almacenamiento` (select: **2–8°C, -20°C, -80°C, Ambiente**)<br>- `valor_unitario_usd` (decimal > 0)<br>- `certificaciones_sanitarias[]` (multi-select: **FDA, EMA, INVIMA, DIGEMID, COFEPRIS**)<br>- `tiempo_entrega_estandar_dias` (entero ≥0)<br>**Carga masiva (CSV/Excel) / Columnas requeridas**<br>- `sku`, `nombre_producto`, `proveedor_id`, `condicion_almacenamiento`, `valor_unitario_usd`, `certificaciones_sanitarias` *(lista separada por “;”)*, `tiempo_entrega_estandar_dias`, `ficha_tecnica_url` *(opcional)*<br>**Validaciones**<br>- `sku`: obligatorio, único por proveedor.<br>- `condicion_almacenamiento`: solo valores del PDF.<br>- `valor_unitario_usd`: número >0 (2 decimales).<br>- Archivo masivo: estructura exacta de columnas; filas inválidas → reporte de errores por línea; no se persiste parcial si se marca “rechazar lote ante errores”.<br>**Reglas de negocio**<br>- Producto debe heredar restricciones logísticas según `condicion_almacenamiento` para uso en rutas.<br>- Un producto solo puede asociarse a proveedores con certificaciones compatibles; si no, bloquear con mensaje. carga masiva de catálogo externo en **≤3 s** (según PDF).<br>**Auditoría**<br>- Registrar altas/ediciones y origen (manual o masivo).<br>**Errores controlados**<br>- CSV con códigos de error por fila; descarga del log de validación.
-| Mock | <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b757b967-3ab2-4599-9ea2-11ea05af25ff" /> |
-| Puntos de historia | 13 |
-| Responsable |  |
+<table border="1">
+  <tr>
+    <th>Identificador</th>
+    <td>HU-002</td>
+  </tr>
+  <tr>
+    <th>Nombre</th>
+    <td>Cargar productos de forma individual</td>
+  </tr>
+  <tr>
+    <th>Descripción</th>
+    <td>Como administrador quiero registrar productos de forma individual para consolidar el catálogo con la información técnica y regulatoria requerida de los productos ofrecidos por un proveedor.</td>
+  </tr>
+  <tr>
+    <th>Criterios de aceptación</th>
+    <td>
+      <strong>Formulario (registro individual) / Datos de entrada</strong><br>
+<ul>
+  <li><code>SKU</code>: (texto de tipo alfanumérico)</li>
+  <li><code>nombre_producto</code>: (texto)</li>
+  <li><code>proveedor_id</code> (select; proveedor existente)</li>
+  <li><code>ficha_tecnica_archivo</code> (archivo PDF) <em>o</em> <code>ficha_tecnica_url</code> (URL)</li>
+  <li><code>condicion_almacenamiento</code> (select: <strong>2–8°C, -20°C, -80°C, Ambiente</strong>)</li>
+  <li><code>valor_unitario_usd</code> (decimal > 0)</li>
+  <li><code>certificaciones_sanitarias[]</code> (multi-select: <strong>FDA, EMA, INVIMA, DIGEMID, COFEPRIS</strong>)</li>
+  <li><code>tiempo_entrega_estandar_dias</code> (entero ≥0)</li>
+</ul>
+
+
+<strong>Carga masiva (CSV/Excel) / Columnas requeridas</strong><br>
+      - <code>sku</code>, <code>nombre_producto</code>, <code>proveedor_id</code>, <code>condicion_almacenamiento</code>, <code>valor_unitario_usd</code>, <code>certificaciones_sanitarias</code> <em>(lista separada por “;”)</em>, <code>tiempo_entrega_estandar_dias</code>, <code>ficha_tecnica_url</code> <em>(opcional)</em><br>
+
+<strong>Validaciones</strong><br>
+<ul>
+   <li><code>SKU</code>:
+     <ul>
+       <li>Dato obligatorio.</li>
+       <li>Debe ser un valor único para cada producto que ofrece el proveedor.</li>
+       <li>El dato no puede contener el valor 0 (cero) en su estructura.</li>
+     </ul>
+   </li>
+   <li><code>condicion_almacenamiento</code>: solo valores del PDF.</li>
+   <li><code>valor_unitario_usd</code>: número >0 (2 decimales).</li>
+   <li>Archivo masivo: estructura exacta de columnas; filas inválidas → reporte de errores por línea; no se persiste parcial si se marca “rechazar lote ante errores”.</li>
+</ul>
+
+<strong>Reglas de negocio</strong><br>
+- Producto debe heredar restricciones logísticas según <code>condicion_almacenamiento</code> para uso en rutas.<br>
+- Un producto solo puede asociarse a proveedores con certificaciones compatibles; si no, bloquear con mensaje. carga masiva de catálogo externo en <strong>≤3 s</strong> (según PDF).<br>
+
+<strong>Auditoría</strong><br>
+- Registrar altas/ediciones y origen (manual o masivo).<br>
+
+<strong>Errores controlados</strong><br>
+- CSV con códigos de error por fila; descarga del log de validación.
+    </td>
+  </tr>
+  <tr>
+    <th>Mock</th>
+    <td><img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b757b967-3ab2-4599-9ea2-11ea05af25ff" /></td>
+  </tr>
+  <tr>
+    <th>Puntos de historia</th>
+    <td>13</td>
+  </tr>
+  <tr>
+    <th>Responsable</th>
+    <td></td>
+  </tr>
+</table>
+
 
 ## Revisión
 
