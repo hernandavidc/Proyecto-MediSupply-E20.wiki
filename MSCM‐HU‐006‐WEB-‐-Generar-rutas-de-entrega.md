@@ -5,7 +5,7 @@
   </tr>
   <tr>
     <th>Nombre</th>
-    <td>MSCM‐HU‐006‐WEB ‐ Generar de rutas de entrega</td>
+    <td>MSCM‐HU‐006‐WEB ‐ Generar rutas de entrega</td>
   </tr>
   <tr>
     <th>Descripción</th>
