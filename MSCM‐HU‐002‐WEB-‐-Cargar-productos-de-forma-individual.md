@@ -25,37 +25,119 @@
             <li>Puede ser una URL que rediriga a la página donde se encuentre la información referente a la ficha técnica del producto.</li>
           </ul>
         </li>
-        <li><code>condicion_almacenamiento</code> (select: <strong>2–8°C, -20°C, -80°C, Ambiente</strong>)</li>
-        <li><code>valor_unitario_usd</code> (decimal > 0)</li>
-        <li><code>certificaciones_sanitarias[]</code> (multi-select: <strong>FDA, EMA, INVIMA, DIGEMID, COFEPRIS</strong>)</li>
-        <li><code>tiempo_entrega_estandar_dias</code> (entero ≥0)</li>
+        <li>
+          <code>Condición de almacenamiento</code>: Se divide en la siguientes secciones para ampliar la información del tratamiento del producto. 
+          <ul>
+            <li>Temperatura de almacenamiento: Lista desplegable con valores entre -80°C hasta los 8°C</li>
+            <li>Condiciones de húmedad: Descripción de las condiciones de húmedad necesarias para el producto.</li>
+            <li>Luz: Descripción de las condiciones de luz necesarias para conservar el producto.</li>
+            <li>Ventilación: Descripción de las condiciones de ventilación necesarios para conservar el producto.</li>
+            <li>Seguridad: Descripción de las condiciones de seguridad que debe cumplir la bodega para conservar el producto a salvo.</li>
+            <li>Envase: Descripción de las condiciones que debe cumplir el envase del producto para que conserve todas sus propiedades.</li>
+          </ul>
+        </li>
+        <li>
+          <code>Organización</code>: Criterios que debe cumplir la bodega para embalar los productos de forma que pueda ser encontrado de forma más rápida.
+          <ul>
+            <li>
+              <p>Tipo de medicamento: Lista desplegable de los tipos de medicamentos. Los posibles valores son:</p>
+              <table border="1">
+                <thead>
+                  <tr><th>#</th><th>Tipo de Medicamento</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>Analgésicos</td></tr>
+                  <tr><td>2</td><td>Antibióticos</td></tr>
+                  <tr><td>3</td><td>Antiinflamatorios</td></tr>
+                  <tr><td>4</td><td>Antivirales</td></tr>
+                  <tr><td>5</td><td>Antifúngicos</td></tr>
+                  <tr><td>6</td><td>Antipiréticos</td></tr>
+                  <tr><td>7</td><td>Antihistamínicos</td></tr>
+                  <tr><td>8</td><td>Anticonvulsivos</td></tr>
+                  <tr><td>9</td><td>Antidepresivos</td></tr>
+                  <tr><td>10</td><td>Antipsicóticos</td></tr>
+                  <tr><td>11</td><td>Antidiabéticos</td></tr>
+                  <tr><td>12</td><td>Antihipertensivos</td></tr>
+                  <tr><td>13</td><td>Anticoagulantes</td></tr>
+                  <tr><td>14</td><td>Antieméticos</td></tr>
+                  <tr><td>15</td><td>Antiespasmódicos</td></tr>
+                  <tr><td>16</td><td>Broncodilatadores</td></tr>
+                  <tr><td>17</td><td>Corticoides</td></tr>
+                  <tr><td>18</td><td>Diuréticos</td></tr>
+                  <tr><td>19</td><td>Inmunosupresores</td></tr>
+                  <tr><td>20</td><td>Vacunas</td></tr>
+                  <tr><td>21</td><td>Otros</td></tr>
+                </tbody>
+              </table>
+            </li>
+            <li>Fecha de vencimiento: Valor de tipo fecha. En formato yyyy-mm-dd</li>
+          </ul>
+        </li>
+        <li><code>Valor unitario</code>: Valor del medicamento expresado en dolares.</li>
+        <li>
+          <p><code>Certificaciones sanitarias</code>: Lista de chequeo con selección de mútiples valores como los listados a continuación:</p>
+          <table border="1">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Certificación Sanitaria</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Registro Sanitario</td></tr>
+              <tr><td>2</td><td>Certificado de Buenas Prácticas de Manufactura (BPM/GMP)</td></tr>
+              <tr><td>3</td><td>Certificado de Buenas Prácticas de Laboratorio (BPL/GLP)</td></tr>
+              <tr><td>4</td><td>Certificado de Buenas Prácticas de Distribución (BPD/GDP)</td></tr>
+              <tr><td>5</td><td>Certificado de Análisis de Lote</td></tr>
+              <tr><td>6</td><td>Certificado de Farmacovigilancia</td></tr>
+              <tr><td>7</td><td>Certificado de Producto Farmacéutico (CPP)</td></tr>
+              <tr><td>8</td><td>Certificado de Libre Venta</td></tr>
+              <tr><td>9</td><td>Certificado de Cumplimiento Normativo</td></tr>
+              <tr><td>10</td><td>Certificado de Estabilidad</td></tr>
+              <tr><td>11</td><td>Certificado de Bioequivalencia/Biodisponibilidad</td></tr>
+              <tr><td>12</td><td>Certificado de Origen</td></tr>
+            </tbody>
+          </table>
+        </li>
       </ul>
       <strong>Carga masiva (CSV/Excel) / Columnas requeridas</strong><br>
-            - <code>sku</code>, <code>nombre_producto</code>, <code>proveedor_id</code>, <code>condicion_almacenamiento</code>, <code>valor_unitario_usd</code>, <code>certificaciones_sanitarias</code> <em>(lista separada por “;”)</em>, <code>tiempo_entrega_estandar_dias</code>, <code>ficha_tecnica_url</code> <em>(opcional)</em><br>
-
-<strong>Validaciones</strong><br>
-<ul>
-   <li><code>SKU</code>:
-     <ul>
-       <li>Dato obligatorio.</li>
-       <li>Debe ser un valor único para cada producto que ofrece el proveedor.</li>
-       <li>El dato no puede contener el valor 0 (cero) en su estructura.</li>
-     </ul>
-   </li>
-   <li><code>condicion_almacenamiento</code>: solo valores del PDF.</li>
-   <li><code>valor_unitario_usd</code>: número >0 (2 decimales).</li>
-   <li>Archivo masivo: estructura exacta de columnas; filas inválidas → reporte de errores por línea; no se persiste parcial si se marca “rechazar lote ante errores”.</li>
-</ul>
-
-<strong>Reglas de negocio</strong><br>
-- Producto debe heredar restricciones logísticas según <code>condicion_almacenamiento</code> para uso en rutas.<br>
-- Un producto solo puede asociarse a proveedores con certificaciones compatibles; si no, bloquear con mensaje. carga masiva de catálogo externo en <strong>≤3 s</strong> (según PDF).<br>
-
-<strong>Auditoría</strong><br>
-- Registrar altas/ediciones y origen (manual o masivo).<br>
-
-<strong>Errores controlados</strong><br>
-- CSV con códigos de error por fila; descarga del log de validación.
+      <ul>
+        <li><code>sku</code></li>
+        <li><code>nombre_producto</code></li>
+        <li><code>proveedor_id</code></li>
+        <li><code>condicion_almacenamiento</code></li>
+        <li><code>valor_unitario_usd</code></li>
+        <li><code>certificaciones_sanitarias</code> <em>(lista separada por “;”)</em></li>
+        <li><code>tiempo_entrega_estandar_dias</code></li>
+        <li><code>ficha_tecnica_url</code> <em>(opcional)</em></li>
+      </ul><br>
+      <strong>Validaciones</strong><br>
+      <ul>
+        <li><code>SKU</code>:
+          <ul>
+            <li>Dato obligatorio.</li>
+            <li>Debe ser un valor único para cada producto que ofrece el proveedor.</li>
+            <li>El dato no puede contener el valor 0 (cero) en su estructura.</li>
+          </ul>
+        </li>
+        <li><code>Condición de almacenamiento</code>: Los valores para cada condición de almacenamiento son obligatorios; sin embargo, sino no se tiene información sobre alguna condición, el sistema registrará por defecto el enunciado <i>No aplica</i>.</li>
+        <li>
+          <p><code>Valor unitario</code>:</p>
+          <ul>
+            <li>Dato obligatorio.</li>
+            <li>Debe ser un valor mayor a 0 (cero).</li>
+            <li>El valor debe estar expresado en dólares americanos (USD).</li>
+            <li>El valor debe ser numérico con 2 decimales.</li>
+        </li>
+        <li>Archivo masivo: estructura exacta de columnas; filas inválidas → reporte de errores por línea; no se persiste parcial si se marca “rechazar lote ante errores”.</li>
+      </ul>
+      <strong>Reglas de negocio</strong><br>
+      - Producto debe heredar restricciones logísticas según <code>condicion_almacenamiento</code> para uso en rutas.<br>
+      - Un producto solo puede asociarse a proveedores con certificaciones compatibles; si no, bloquear con mensaje. carga masiva de catálogo externo en <strong>≤3 s</strong> (según PDF).<br>
+      <strong>Auditoría</strong><br>
+      - Registrar altas/ediciones y origen (manual o masivo).<br>
+      <strong>Errores controlados</strong><br>
+      - CSV con códigos de error por fila; descarga del log de validación.
     </td>
   </tr>
   <tr>
