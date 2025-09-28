@@ -14,6 +14,7 @@
 3. [MSCM-HU-003-WEB - Registrar vendedor](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90003%E2%80%90WEB-%E2%80%93-Registrar-vendedor)
 4. [MSCM-HU‐004-WEB – Crear plan de venta](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90004%E2%80%90WEB-%E2%80%93-Crear-plan-de-venta)
 5. [MSCM‐HU‐005‐WEB ‐ Carga de productos de forma másiva](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM‐HU‐005‐WEB-‐-Carga-de-productos-de-forma-másiva)
+6. [MSCM‐HU‐006‐WEB ‐ Consulta de reportes e informes de los vendedores](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM‐HU‐005‐WEB-‐-consulta-de-reportes-e-informes-de-los-vendedores)
 
 ---
 
