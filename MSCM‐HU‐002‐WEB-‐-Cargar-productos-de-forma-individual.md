@@ -133,7 +133,7 @@
       </ul>
       <strong>Reglas de negocio</strong><br>
       - Producto debe heredar restricciones logísticas según <code>condicion_almacenamiento</code> para uso en rutas.<br>
-      - Un producto solo puede asociarse a proveedores con certificaciones compatibles; si no, bloquear con mensaje. carga masiva de catálogo externo en <strong>≤3 s</strong> (según PDF).<br>
+      - Un producto solo puede asociarse a proveedores con certificaciones compatibles; si no, bloquear con mensaje. carga masiva de catálogo externo en <strong>≤3 s</strong>.<br>
       <strong>Auditoría</strong><br>
       - Registrar altas/ediciones y origen (manual o masivo).<br>
       <strong>Errores controlados</strong><br>
