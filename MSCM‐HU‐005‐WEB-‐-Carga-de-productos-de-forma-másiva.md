@@ -58,7 +58,7 @@
   </tr>
   <tr>
     <th>Puntos de historia</th>
-    <td>13</td>
+    <td>8</td>
   </tr>
   <tr>
     <th>Responsable</th>
