@@ -150,7 +150,7 @@
   </tr>
   <tr>
     <th>Valor de negocio</th>
-    <td></td>
+    <td>5</td>
   </tr>
   <tr>
     <th>Responsable</th>
