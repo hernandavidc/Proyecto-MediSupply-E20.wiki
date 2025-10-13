@@ -149,8 +149,12 @@
     <td>8</td>
   </tr>
   <tr>
-    <th>Responsable</th>
+    <th>Valor de negocio</th>
     <td></td>
+  </tr>
+  <tr>
+    <th>Responsable</th>
+    <td>Dario Alexander Buitrago Corredor</td>
   </tr>
 </table>
 
