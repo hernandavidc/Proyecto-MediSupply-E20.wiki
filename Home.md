@@ -43,3 +43,9 @@
 
 ## 4. Tablero del proyecto
 - [Enlace al Tablero](https://github.com/users/hernandavidc/projects/1)
+
+---
+
+## 5. Estrategia de versionamiento
+
+[GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
