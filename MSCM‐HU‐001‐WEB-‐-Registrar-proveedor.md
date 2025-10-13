@@ -7,6 +7,10 @@ Mock |<img width="1024" height="1536" alt="image" src="https://github.com/user-a
 Puntos de historia | 13 |
 Responsable |  |
 
+### Tareas asociadas
+- [x] #91 [Implementar funcionalidad de registro de proveedores en microservicio de usuarios (HU-001)](https://github.com/hernandavidc/Proyecto-MediSupply-E20/issues/91)
+
+
 ## Revisión
 
 | Atributo                | Comentario | Realizado por |
