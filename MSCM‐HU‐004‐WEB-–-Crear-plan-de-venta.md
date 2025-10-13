@@ -7,7 +7,7 @@
 | Mock | <img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/b1e1826e-d099-4c85-9d08-a1da3f4cb173" /> |
 | Puntos de historia | 8 |
 | Valor de negocio |  |
-| Responsable | Miguel Enrique Ruiz Aldana |
+| Responsable | Hernán David Álvarez Caballero |
 
 ## Revisión
 
