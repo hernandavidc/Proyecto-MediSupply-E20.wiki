@@ -6,6 +6,7 @@
 | Fuente de datos | CRUD del sistema; `vendedor_id` viene de HU-003 y `productos_objetivo[]` de HU-002. |
 | Mock | <img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/b1e1826e-d099-4c85-9d08-a1da3f4cb173" /> |
 | Puntos de historia | 8 |
+| Valor de negocio |  |
 | Responsable |  |
 
 ## Revisión
