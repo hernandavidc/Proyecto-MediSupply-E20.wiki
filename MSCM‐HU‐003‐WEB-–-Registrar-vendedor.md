@@ -6,6 +6,7 @@
 | Fuente de datos | CRUD del sistema. |
 | Mock | <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/65df2cfc-25ec-4ddc-8f6c-dc980a4d89d6" />|
 | Puntos de historia | 5 |
+| Valor de negocio | 5 |
 | Responsable |  |
 
 ## Revisión
