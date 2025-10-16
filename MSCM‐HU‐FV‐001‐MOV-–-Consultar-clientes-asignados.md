@@ -1,9 +1,7 @@
-# Consultar clientes asignados
-
-Identificador | FV-01
--- | --
-Nombre | Consultar clientes asignados
-Descripción | Como vendedor quiero consultar la lista de clientes asignados, para preparar y priorizar mis visitas en función de la ubicación y perfil de cada institución.
+| Identificador | MSCM‐HU‐FV‐001‐MOV |
+| -- | -- |
+| Nombre | Consultar clientes asignados |
+| Descripción | Como vendedor quiero consultar la lista de clientes asignados, para preparar y priorizar mis visitas en función de la ubicación y perfil de cada institución. 
 Criterios de aceptación | - La información debe incluir nombre de institución, dirección, contacto principal.
 Mock | <img width="278" height="696" alt="image" src="https://github.com/user-attachments/assets/fb9dcc26-0b38-45ac-9d2f-8d59007ae0dd" /> |
 | Puntos de historia | 13 |
