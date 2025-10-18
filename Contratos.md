@@ -141,6 +141,195 @@ Response: 200
 ]
 ```
 
+
+## GET vendedores
+
+Curl:
+```bash
+curl --location '{dominio}/vendedores' \ 
+--data ''
+```
+
+Response: 200
+```json
+[
+    {
+        "nombre": "Nombre vendedor 1",
+        "id": 1,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 2",
+        "id": 2,
+        "estado": "INACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 3",
+        "id": 3,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 4",
+        "id": 4,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 5",
+        "id": 5,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 6",
+        "id": 6,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 7",
+        "id": 7,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 8",
+        "id": 8,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 9",
+        "id": 9,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 10",
+        "id": 10,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 11",
+        "id": 11,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 12",
+        "id": 12,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 13",
+        "id": 13,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 14",
+        "id": 14,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 15",
+        "id": 15,
+        "estado": "ACTIVO"
+    },
+    {
+        "nombre": "Nombre vendedor 16",
+        "id": 16,
+        "estado": "ACTIVO"
+    }
+]
+```
+
+## GET productos
+
+Curl:
+```bash
+curl --location '{dominio}/productos' \
+    --data ''
+```
+
+Response: 200
+```json
+[
+    {
+        "id": 1,
+        "nombre": "Nombre del producto",
+    },
+    {
+        "id": 2,
+        "nombre": "Nombre del producto 2",
+    },
+    {
+        "id": 3,
+        "nombre": "Nombre del producto 3",
+    },
+    {
+        "id": 4,
+        "nombre": "Nombre del producto 4",
+    },
+    {
+        "id": 5,
+        "nombre": "Nombre del producto 5",
+    },
+    {
+        "id": 6,
+        "nombre": "Nombre del producto 6",
+    },
+    {
+        "id": 7,
+        "nombre": "Nombre del producto 7",
+    },
+    {
+        "id": 8,
+        "nombre": "Nombre del producto 8",
+    },
+    {
+        "id": 9,
+        "nombre": "Nombre del producto 9",
+    },
+    {
+        "id": 10,
+        "nombre": "Nombre del producto 10",
+    },
+    {
+        "id": 11,
+        "nombre": "Nombre del producto 11",
+    },
+    {
+        "id": 12,
+        "nombre": "Nombre del producto 12",
+    },
+    {
+        "id": 13,
+        "nombre": "Nombre del producto 13",
+    },
+    {
+        "id": 14,
+        "nombre": "Nombre del producto 14",
+    },
+    {
+        "id": 15,
+        "nombre": "Nombre del producto 15",
+    },
+    {
+        "id": 16,
+        "nombre": "Nombre del producto 16",
+    },
+    {
+        "id": 17,
+        "nombre": "Nombre del producto 17",
+    },
+    {
+        "id": 18,
+        "nombre": "Nombre del producto 18",
+    },
+    {
+        "id": 19,
+        "nombre": "Nombre del producto 19",
+    },
+    {
+        "id": 20,
+        "nombre": "Nombre del producto 20",
+    }
+]
+```
+
 ## POST vendedores
 
 Curl:
@@ -301,3 +490,32 @@ Response: 201
     "tiempo_entrega_dias": 7
 }
 ```
+
+## POST planes-venta
+
+Curl:
+```bash
+curl --location --request POST '{dominio}/planes-venta' \
+--data '{
+  "vendedor": 12,
+  "periodo": "Q3",
+  "anio": 2025,
+  "pais": 3,
+  "productos_objetivo": [5, 9, 11],
+  "meta_monetaria_usd": 15000.00
+}'  
+```
+
+Response: 201
+```json
+{
+    "id": 1,
+    "vendedor": 12,
+    "periodo": "Q3",
+    "anio": 2025,
+    "pais": 3,
+    "productos_objetivo": [5, 9, 11],
+    "meta_monetaria_usd": 15000.00
+}
+```
+
