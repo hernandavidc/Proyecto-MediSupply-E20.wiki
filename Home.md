@@ -34,16 +34,16 @@
 
 ---
 
-## 3. Acta de constitución del proyecto
+# 3. Acta de constitución del proyecto
 - [Enlace al Acta de Constitución](https://uniandes-my.sharepoint.com/:w:/r/personal/a_becerraa_uniandes_edu_co/Documents/Semestre%204/Proyecto%20integrador%201/Acta-de-Constitucion_E20.docx?d=we79b304a081b4b42b689eb55d2728353&csf=1&web=1&e=c8Qjzw)
 
 ---
 
-## 4. Tablero del proyecto
+# 4. Tablero del proyecto
 - [Enlace al Tablero](https://github.com/users/hernandavidc/projects/1)
 
 ---
 
-## 5. Estrategia de versionamiento
+# 5. Estrategia de versionamiento
 
 [GitFlow](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/GitFlow)
