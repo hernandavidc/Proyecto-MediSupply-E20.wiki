@@ -2,9 +2,7 @@
 
 - [Tablero del proyecto](https://github.com/users/hernandavidc/projects/1)
 
-# Entrega Semana 1
-
-## 1. Épicas y Features del componente Web
+# 1. Épicas y Features del componente Web
 - **Épica 1:** [Gestión de proveedores y catálogo de productos](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP001-:-Gesti%C3%B3n-de-proveedores-y-cat%C3%A1logo-de-productos--(WEB))
 - **Épica 2:** [Gestión de vendedores y planes de venta](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP002-:-(WEB)-%E2%80%93-Gesti%C3%B3n-de-vendedores-y-planes-de-venta)
 
@@ -18,7 +16,7 @@
 
 ---
 
-## 2. Épicas y Features del componente Móvil
+# 2. Épicas y Features del componente Móvil
 - **Épica 1:** [EP003 - Módulo Fuerza de venta](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP003-:-Modulo-fuerza-de-venta-(Movil))
 - **Épica 2:** [EP004 - Módulo cliente](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP004:-Modulo-cliente-(Movil))
 
@@ -48,4 +46,4 @@
 
 ## 5. Estrategia de versionamiento
 
-[GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+[GitFlow](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/GitFlow)
