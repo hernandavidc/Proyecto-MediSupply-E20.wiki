@@ -1,7 +1,5 @@
-# FV-04 - Crear pedido en línea
-
-Identificador | FV-04
--- | --
+| Identificador | MSCM‐FV‐004‐MOV |
+| -- | -- |
 Nombre | Crear pedido en línea
 Descripción | Como vendedor quiero crear un pedido en línea con consulta de inventario en tiempo real, para garantizar la disponibilidad y ofrecer fechas de entrega precisas al cliente.
 Criterios de aceptación | - Validación de disponibilidad por lote, bodega y país.<br>- Tiempo estimado de entrega calculado y mostrado inmediatamente.
