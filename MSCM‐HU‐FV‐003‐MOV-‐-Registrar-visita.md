@@ -5,7 +5,8 @@ Descripción | Como vendedor quiero registrar los detalles de una visita a un cl
 Criterios de aceptación | - El registro debe incluir coordenadas GPS.<br>- Se debe permitir añadir notas y evidencias (fotos/videos).
 Mock | <img width="720" height="668" alt="Captura de pantalla 2025-08-10 a la(s) 2 52 02 p  m" src="https://github.com/user-attachments/assets/90cf8e28-254b-4c6c-9fc1-a9230434d3b1" /> |
 | Puntos de historia | 8 |
-| Responsable |  |
+| Valor de negocio | 4 |
+| Responsable | Adrián Francisco Becerra Arias |
 
 ## Revisión
 
