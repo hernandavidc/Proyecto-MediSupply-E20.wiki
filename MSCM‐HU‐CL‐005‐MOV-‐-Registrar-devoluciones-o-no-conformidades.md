@@ -8,7 +8,8 @@ Descripción | Como cliente institucional quiero registrar devoluciones o no con
 Criterios de aceptación | - Adjuntar fotos y texto.
 Mock | <img width="470" height="838" alt="Captura de pantalla 2025-08-10 a la(s) 5 34 34 p  m" src="https://github.com/user-attachments/assets/05532fea-adf2-44ff-9b3a-61c408353bd7" /> |
 | Puntos de historia | 8 |
-| Responsable |  |
+| Valor de negocio | 4 |
+| Responsable | Adrián Francisco Becerra Arias |
 
 
 ## Revisión
