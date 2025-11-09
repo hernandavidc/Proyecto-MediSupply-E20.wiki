@@ -7,7 +7,8 @@ Descripción | Como cliente institucional quiero crear pedidos desde la aplicaci
 Criterios de aceptación | - Validar disponibilidad en tiempo real.<br>- Confirmar recepción del pedido.
 Mock | ![MockUps - ProyectoFinal-CL-02](https://github.com/user-attachments/assets/2aa2527f-6f73-4f01-a74c-ca3c35671687) |
 | Puntos de historia | 8 |
-| Responsable |  |
+| Valor de negocio | 4 |
+| Responsable | Adrián Francisco Becerra Arias |
 
 
 ## Revisión
