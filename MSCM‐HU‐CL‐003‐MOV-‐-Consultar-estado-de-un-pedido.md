@@ -7,7 +7,8 @@ Descripción | Como cliente institucional quiero consultar el estado de mis pedi
 Criterios de aceptación | - Indicar fecha/hora estimada de entrega.<br>- Indicar camión asignado y permitir seguimiento en mapa.
 Mock | <img width="592" height="491" alt="Captura de pantalla 2025-08-10 a la(s) 5 07 21 p  m" src="https://github.com/user-attachments/assets/175ba843-a2cb-42a1-a257-158c65463f63" /> |
 | Puntos de historia | 13 |
-| Responsable |  |
+| Valor de negocio | 4 |
+| Responsable | Adrián Francisco Becerra Arias |
 
 
 ## Revisión
