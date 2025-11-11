@@ -3,7 +3,7 @@
 Nombre | Consultar ruta de visitas
 Descripción | Como vendedor quiero visualizar mi ruta de visitas programada con tiempos estimados de desplazamiento, para optimizar mi itinerario diario y cumplir con los tiempos pactados con cada cliente.
 Criterios de aceptación | - El cálculo de desplazamientos debe ser preciso con base en geolocalización.<br>- El orden optimizado debe sugerirse automáticamente.<br>- La vista debe incluir un **selector de fecha** (calendario o input tipo date) que permita al vendedor consultar rutas de visitas en diferentes días.<br>- Por defecto, la fecha seleccionada debe ser el día actual.<br>- Si el usuario selecciona una fecha sin visitas programadas, el sistema debe mostrar el mensaje: *“No hay visitas programadas para esta fecha”*.
-Mock | <img width="269" height="546" alt="Captura de pantalla 2025-08-10 a la(s) 12 35 34 p  m" src="https://github.com/user-attachments/assets/a5766913-05b8-4b43-ba75-07567911b3b9" /> |
+Mock | <img width="245" height="622" alt="image" src="https://github.com/user-attachments/assets/140dddb5-8062-4adb-8c76-04feee6cfdf7" /> |
 | Puntos de historia | 13 |
 | Valor de negocio | 4 |
 | Responsable | Adrián Francisco Becerra Arias |
