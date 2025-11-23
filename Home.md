@@ -21,16 +21,16 @@
 - **Épica 2:** [EP004 - Módulo cliente](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/%C3%89PICA-EP004:-Modulo-cliente-(Movil))
 
 ### Features Móvil 📱
-- [MSCM-HU-FV‐001-MOV – Consultar clientes asignados](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90001%E2%80%90MOV-%E2%80%93-Consultar-clientes-asignados)
-- [MSCM-HU-FV‐002-MOV ‐ Consultar ruta de visitas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90002%E2%80%90MOV-%E2%80%90-Consultar-ruta-de-visitas)
-- [MSCM-HU-FV-003-MOV – Registrar visita](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90003%E2%80%90MOV-%E2%80%90-Registrar-visita)
-- [MSCM-HU-FV-004-MOV – Crear pedido en línea](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90FV%E2%80%90004%E2%80%90MOV-%E2%80%90-Crear-pedido-en-linea)
-- [MSCM-HU-FV-005-MOV – Recomendar productos](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90005%E2%80%90MOV-%E2%80%90-Recomendar-productos)
-- [MSCM-HU-CL-001-MOV – Registrar cliente institucional](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90001%E2%80%90MOV-%E2%80%90-Registrar-cliente-institucional)
-- [MSCM-HU-CL‐002-MOV ‐ Crear pedido por parte del cliente](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90002%E2%80%90MOV-%E2%80%90-Crear-pedido-por-parte-del-cliente)
-- [MSCM-HU-CL-003-MOV – Consultar estado de un pedido](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90003%E2%80%90MOV-%E2%80%90-Consultar-estado-de-un-pedido)
-- [MSCM-HU-CL-004-MOV – Consultar entregas programadas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90004%E2%80%90MOV-%E2%80%90-Consultar-entregas-programadas)
-- [MSCM-HU-CL‐005-MOV ‐ Registrar devoluciones o no conformidades](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90005%E2%80%90MOV-%E2%80%90-Registrar-devoluciones-o-no-conformidades)
+- [MSCM-HU-FV‐001-MOV – Consultar clientes asignados](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90001%E2%80%90MOV-%E2%80%93-Consultar-clientes-asignados)✅
+- [MSCM-HU-FV‐002-MOV ‐ Consultar ruta de visitas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90002%E2%80%90MOV-%E2%80%90-Consultar-ruta-de-visitas) Pendiente front - Backend listo
+- [MSCM-HU-FV-003-MOV – Registrar visita](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90003%E2%80%90MOV-%E2%80%90-Registrar-visita) pendiente - falta PUT en el backend
+- [MSCM-HU-FV-004-MOV – Crear pedido en línea](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90FV%E2%80%90004%E2%80%90MOV-%E2%80%90-Crear-pedido-en-linea) Adrian
+- [MSCM-HU-FV-005-MOV – Recomendar productos](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90FV%E2%80%90005%E2%80%90MOV-%E2%80%90-Recomendar-productos) Pendiente 100%
+- [MSCM-HU-CL-001-MOV – Registrar cliente institucional](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90001%E2%80%90MOV-%E2%80%90-Registrar-cliente-institucional) Adrian 90% Completo
+- [MSCM-HU-CL‐002-MOV ‐ Crear pedido por parte del cliente](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90002%E2%80%90MOV-%E2%80%90-Crear-pedido-por-parte-del-cliente) Adrian
+- [MSCM-HU-CL-003-MOV – Consultar estado de un pedido](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90003%E2%80%90MOV-%E2%80%90-Consultar-estado-de-un-pedido) Dario
+- [MSCM-HU-CL-004-MOV – Consultar entregas programadas](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90004%E2%80%90MOV-%E2%80%90-Consultar-entregas-programadas) Dario
+- [MSCM-HU-CL‐005-MOV ‐ Registrar devoluciones o no conformidades](https://github.com/hernandavidc/Proyecto-MediSupply-E20/wiki/MSCM%E2%80%90HU%E2%80%90CL%E2%80%90005%E2%80%90MOV-%E2%80%90-Registrar-devoluciones-o-no-conformidades) Dario - falta foto en backend
 
 ---
 
